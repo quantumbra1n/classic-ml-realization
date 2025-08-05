@@ -1,0 +1,14 @@
+{
+"meta":{"test_sets":[],"test_metrics":[],"learn_metrics":[{"best_value":"Min","name":"MultiClass"}],"launch_mode":"Train","parameters":"","iteration_count":10,"learn_sets":["learn"],"name":"experiment"},
+"iterations":[
+{"learn":[0.3633784983],"iteration":0,"passed_time":0.000855571125,"remaining_time":0.007700140125},
+{"learn":[0.2352430792],"iteration":1,"passed_time":0.001484485268,"remaining_time":0.005937941073},
+{"learn":[0.1831934503],"iteration":2,"passed_time":0.002353912522,"remaining_time":0.005492462551},
+{"learn":[0.140087984],"iteration":3,"passed_time":0.003096994069,"remaining_time":0.004645491103},
+{"learn":[0.1131865499],"iteration":4,"passed_time":0.003749275495,"remaining_time":0.003749275495},
+{"learn":[0.09099057871],"iteration":5,"passed_time":0.00428509029,"remaining_time":0.00285672686},
+{"learn":[0.07719775946],"iteration":6,"passed_time":0.004812904756,"remaining_time":0.002062673467},
+{"learn":[0.06575930552],"iteration":7,"passed_time":0.005309590181,"remaining_time":0.001327397545},
+{"learn":[0.05515820163],"iteration":8,"passed_time":0.005898816921,"remaining_time":0.0006554241023},
+{"learn":[0.04724778543],"iteration":9,"passed_time":0.006600166809,"remaining_time":0}
+]}
